@@ -108,4 +108,6 @@ const verifyEmail = catchAsync(async (req, res, next) => {
     res.status(200).send("<h1>Email successfully verified, you can go back!</h1>");
 });
 
+const verificationLink = `http://localhost:3000/verify/${token}`;
+
 module.exports = { signup, signin, signout, verifyEmail };

@@ -55,6 +55,12 @@ userSchema.methods.sendVerificationLink = function() {
     sendMail(this.email, "Verification Link", html);
 };
 
+const userSchema = new mongoose.Schema({
+    // ... სხვა ველები (სახელი, იმეილი, პაროლი)
+    isVerified: { type: Boolean, default: false },
+    verificationToken: String
+});
+
 // Model
 const User = mongoose.model("User", userSchema);
 

@@ -7,5 +7,6 @@ authRouter.post('/signup', signup);
 authRouter.post('/signin', signin);
 authRouter.post('/signout', signout);
 authRouter.get('/verify-email', verifyEmail);
+authRouter.get('/verify/:token', verifyEmail);
 
 module.exports = authRouter;
